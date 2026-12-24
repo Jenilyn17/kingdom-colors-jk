@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kingdom Colors — Interactive Bible Coloring Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container" id="app">
+        <header>
+            <div class="brand">
+                <h1>Kingdom Colors</h1>
+                <span class="subtitle" id="verseSubtitle">Genesis 9:13</span>
+            </div>
+            <div class="controls">
+                <select id="pageSelect" aria-label="Choose a Bible coloring page"></select>
+
+                <div class="mode-toggle">
+                    <button id="btnFreestyle" class="active">Freestyle</button>
+                    <button id="btnPBN">Paint by Numbers</button>
+                </div>
+            </div>
+        </header>
+
+        <div class="canvas-wrapper">
+            <svg id="canvas" viewBox="0 0 300 300"></svg>
+        </div>
+
+        <div class="palette-area">
+            <div class="status-msg" id="statusMsg">Pick a color and tap any area to fill!</div>
+            <div class="palette" id="palette"></div>
+            <div class="action-bar">
+                <button id="btnReset">Clear Page</button>
+                <button id="btnDownload" class="btn-primary">Save Artwork</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
