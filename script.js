@@ -283,7 +283,8 @@ function renderPalette() {
 
 function renderCanvas() {
     canvas.innerHTML = "";
-    const svgNS = "http://w3.org";
+    const svgNS = ["http:", "", "www.w3.org", "2000", "svg"].join("/");
+
 
     currentPage.shapes.forEach((shape) => {
         // Create SVG Shape
